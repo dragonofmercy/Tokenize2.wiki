@@ -30,7 +30,7 @@ Tokenize2 works only with select control, so firstable you have to create a new 
 ```
 **Warning: Don't forget the attribute "multiple" on the select**
 
-Next just call the Tokenize2 plugin with javascript
+Next just call the Tokenize2 plugin with javascript.
 
 ```js
 $('#tokenize').tokenize2();
