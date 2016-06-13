@@ -1,4 +1,3 @@
-# Usage
 ## Pre-requisits
 ### jQuery and jQuery-UI
 Include jQuery and jQuery-UI libraries to your page, jQuery-UI css is not required.
